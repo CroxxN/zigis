@@ -1,0 +1,12 @@
+OK
+OK
+OK
+(integer) 11
+"bob smith"
+(integer) 0
+1) "counter"
+2) "user:1"
+3) "user:2"
+(integer) 1
+(integer) 2
+"11"
